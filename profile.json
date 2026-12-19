@@ -1,0 +1,83 @@
+{
+  "username": "Prajwal-0x10",
+  "name": "Prajwal",
+  "accent": "#e8e8ef",
+  "roles": [
+    "AI engineer",
+    "RAG & LLM apps",
+    "Python"
+  ],
+  "chips": [
+    "@Prajwal-0x10",
+    "building in public"
+  ],
+  "headlines": [
+    "I build LLM apps and learn how they work underneath.",
+    "From keyword lookup to vector DBs: RAG, step by step.",
+    "A GPT built from scratch with 3x3 matrices."
+  ],
+  "about": "I work on AI engineering in Python: retrieval-augmented generation, text embeddings, and LLM-powered tools like a Gemini resume reviewer. I also like rebuilding things from first principles, from a pencil-and-paper GPT to linear algebra and calculus notebooks.",
+  "now": "learning system design and building AI engineering projects.",
+  "links": [
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "Prajwal-0x10",
+      "url": "https://github.com/Prajwal-0x10"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/prajwal-gawande-b29b5a1a3",
+      "url": "https://www.linkedin.com/in/prajwal-gawande-b29b5a1a3/"
+    },
+    {
+      "kind": "website",
+      "label": "LeetCode",
+      "handle": "u/prajwalgawande7030",
+      "url": "https://leetcode.com/u/prajwalgawande7030/"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "Resume-Reviewer",
+      "description": "AI resume reviewer on Gemini 2.5 Flash with typed Pydantic output and ATS scores.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Retrieval-Augmented-Generation-RAG",
+      "description": "RAG in three levels: keyword lookup, in-memory embeddings, then Qdrant vector DB.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "GPT-for-Dummies",
+      "description": "A micro-GPT in pure Python where every tensor is 3x3, so you can run it by hand.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Embedding",
+      "description": "Hands-on guide to text embeddings and cosine similarity with sentence-transformers.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": [
+    "py",
+    "html",
+    "git"
+  ],
+  "skills": [
+    "Machine Learning",
+    "ETL",
+    "Design Patterns",
+    "Functional Programming",
+    "Object-Oriented Programming",
+    "Containerization",
+    "Queues",
+    "Knowledge Sharing"
+  ]
+}
